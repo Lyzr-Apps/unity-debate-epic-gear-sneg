@@ -1,0 +1,40 @@
+{
+  "agent_name": "Content Moderation Agent",
+  "agent_id": "69995f04746ef9435cac7e4e",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "approved": {
+      "type": "boolean",
+      "description": "Whether the content is approved"
+    },
+    "confidence": {
+      "type": "number",
+      "description": "Confidence in the verdict 0-1"
+    },
+    "violation_type": {
+      "type": "string",
+      "description": "Type of violation found or none"
+    },
+    "severity": {
+      "type": "string",
+      "description": "Severity: none, low, medium, high, critical"
+    },
+    "reasoning": {
+      "type": "string",
+      "description": "Detailed explanation of the verdict"
+    },
+    "flags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Specific content flags found"
+    },
+    "action_recommended": {
+      "type": "string",
+      "description": "Recommended action: approve, flag_for_review, remove, warn_user"
+    }
+  }
+}

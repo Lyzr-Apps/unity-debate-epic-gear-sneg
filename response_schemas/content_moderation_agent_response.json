@@ -1,0 +1,30 @@
+{
+  "agent_name": "Content Moderation Agent",
+  "agent_id": "69995f04746ef9435cac7e4e",
+  "description": "Reviews uploaded debate videos (via transcript/metadata) and reported content for hate speech, misinformation, personal attacks, and community guideline violations. Returns moderation verdict and reasoning.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "approved": "boolean",
+    "confidence": "number",
+    "violation_type": "string",
+    "severity": "string",
+    "reasoning": "string",
+    "flags": [
+      "string"
+    ],
+    "action_recommended": "string"
+  },
+  "example_response": {
+    "approved": false,
+    "confidence": 0,
+    "violation_type": "Type of violation found or none",
+    "severity": "Severity: none, low, medium, high, critical",
+    "reasoning": "Detailed explanation of the verdict",
+    "flags": [
+      "sample string"
+    ],
+    "action_recommended": "Recommended action: approve, flag_for_review, remove, warn_user"
+  }
+}

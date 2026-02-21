@@ -1,0 +1,30 @@
+{
+  "agent_name": "Topic Moderation Agent",
+  "agent_id": "69995f03a63b170a3b817057",
+  "description": "Reviews submitted debate topics for political balance, appropriateness, and clarity. Ensures topics are framed neutrally to invite discourse from both sides. Rejects or suggests edits for biased or inflammatory framing.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "approved": "boolean",
+    "topic_title": "string",
+    "balance_score": "number",
+    "clarity_score": "number",
+    "feedback": "string",
+    "concerns": [
+      "string"
+    ],
+    "suggested_revision": "string"
+  },
+  "example_response": {
+    "approved": false,
+    "topic_title": "The original or revised topic title",
+    "balance_score": 0,
+    "clarity_score": 0,
+    "feedback": "Detailed feedback on the topic",
+    "concerns": [
+      "sample string"
+    ],
+    "suggested_revision": "Suggested improved wording"
+  }
+}

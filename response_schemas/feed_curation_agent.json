@@ -1,0 +1,46 @@
+{
+  "agent_name": "Feed Curation Agent",
+  "agent_id": "69995f04bdf6b4ca4c1bee54",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "ranked_videos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "rank": {
+            "type": "number"
+          },
+          "score": {
+            "type": "number"
+          },
+          "reason": {
+            "type": "string"
+          }
+        }
+      },
+      "description": "Ordered list of ranked videos"
+    },
+    "curation_rationale": {
+      "type": "string",
+      "description": "Explanation of ranking logic"
+    },
+    "diversity_score": {
+      "type": "number",
+      "description": "Feed diversity score 1-10"
+    },
+    "cross_spectrum_highlight": {
+      "type": "string",
+      "description": "Top cross-spectrum video ID"
+    },
+    "feed_summary": {
+      "type": "string",
+      "description": "Brief summary of the curated feed"
+    }
+  }
+}

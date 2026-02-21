@@ -1,0 +1,40 @@
+{
+  "agent_name": "Topic Moderation Agent",
+  "agent_id": "69995f03a63b170a3b817057",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "approved": {
+      "type": "boolean",
+      "description": "Whether the topic is approved"
+    },
+    "topic_title": {
+      "type": "string",
+      "description": "The original or revised topic title"
+    },
+    "balance_score": {
+      "type": "number",
+      "description": "Political balance score 1-10"
+    },
+    "clarity_score": {
+      "type": "number",
+      "description": "Clarity score 1-10"
+    },
+    "feedback": {
+      "type": "string",
+      "description": "Detailed feedback on the topic"
+    },
+    "concerns": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "List of concerns"
+    },
+    "suggested_revision": {
+      "type": "string",
+      "description": "Suggested improved wording"
+    }
+  }
+}

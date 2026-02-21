@@ -1,0 +1,45 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Action",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "topic_mod_agent",
+      "type": "Agent",
+      "label": "Topic Moderation Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69995f03a63b170a3b817057"
+    },
+    {
+      "id": "feed_curation_agent",
+      "type": "Agent",
+      "label": "Feed Curation Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69995f04bdf6b4ca4c1bee54"
+    },
+    {
+      "id": "content_mod_agent",
+      "type": "Agent",
+      "label": "Content Moderation Agent",
+      "nodeCategory": "agent",
+      "agent_id": "69995f04746ef9435cac7e4e"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "topic_mod_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "feed_curation_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "content_mod_agent"
+    }
+  ]
+}

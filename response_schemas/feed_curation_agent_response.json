@@ -1,0 +1,36 @@
+{
+  "agent_name": "Feed Curation Agent",
+  "agent_id": "69995f04bdf6b4ca4c1bee54",
+  "description": "Ranks and curates the video feed by analyzing cross-spectrum upvote ratios, engagement quality, recency, and viewer preferences. Returns an ordered list of video recommendations for the feed.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "ranked_videos": [
+      {
+        "id": "string",
+        "rank": "number",
+        "score": "number",
+        "reason": "string"
+      }
+    ],
+    "curation_rationale": "string",
+    "diversity_score": "number",
+    "cross_spectrum_highlight": "string",
+    "feed_summary": "string"
+  },
+  "example_response": {
+    "ranked_videos": [
+      {
+        "id": "sample string",
+        "rank": 0,
+        "score": 0,
+        "reason": "sample string"
+      }
+    ],
+    "curation_rationale": "Explanation of ranking logic",
+    "diversity_score": 0,
+    "cross_spectrum_highlight": "Top cross-spectrum video ID",
+    "feed_summary": "Brief summary of the curated feed"
+  }
+}
